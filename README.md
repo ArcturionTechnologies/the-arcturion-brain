@@ -13,7 +13,7 @@ Agents forget. They repeat decisions you already retired, write malformed or sec
 You keep notes as Markdown you can read. The Brain indexes them into a graph that knows what replaced what. It answers "may I write this?" and "may I run this?" with the same verdict, whether the caller is an MCP client, a shell script or `curl`.
 
 ```text
-$ brain query "where does the tide data come from" --limit 1 --radius 1
+$ brain query "where does the tide data come from" --limit 1 --radius 1   # output trimmed
 state: answer
 - Tide data source  <corpus/decisions/tide-data-source.md>
 - Scraped tide tables [superseded] (via supersedes)
