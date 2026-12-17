@@ -2,7 +2,7 @@
 
 A governed memory for AI agents. It's a typed knowledge graph with a write validator, a command risk check and an advisory tier, all served from one implementation over a CLI, MCP and a local HTTP port.
 
-**Get it:** Governed Agent Memory Starter on Gumroad (link coming soon) · $149 · commercial software from Arcturion Technologies. This page describes the product; the source ships with the kit.
+**Get it:** [Governed Agent Memory Starter on Gumroad](https://arcturiontech.gumroad.com/l/arcturion-brain) · $149 · commercial software from Arcturion Technologies. This page describes the product; the source ships with the kit.
 
 ## The problem
 
